@@ -1,0 +1,33 @@
+name: Build Floating Swipe A04s V2 APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'FF_Swipe_V2_GitHub_Ready (2)/FF_Floating_Swipe_A04s_V2/**'
+      - '.github/workflows/build-ff-v2.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 'FF_Swipe_V2_GitHub_Ready (2)/FF_Floating_Swipe_A04s_V2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - uses: android-actions/setup-android@v4
+      - name: Install Android SDK 35
+        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Compile V2 APK
+        run: gradle :app:assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Floating-Swipe-A04s-V2-APK
+          path: 'FF_Swipe_V2_GitHub_Ready (2)/FF_Floating_Swipe_A04s_V2/app/build/outputs/apk/debug/app-debug.apk'

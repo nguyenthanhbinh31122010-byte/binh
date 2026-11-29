@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">Cho phép người dùng bật nút nổi và mô phỏng thao tác vuốt khi họ tự chạm vào nút. Không đọc nội dung màn hình, không tự nhận diện mục tiêu.</string>
+</resources>

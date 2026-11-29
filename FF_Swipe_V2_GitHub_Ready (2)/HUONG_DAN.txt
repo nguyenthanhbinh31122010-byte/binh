@@ -1,0 +1,20 @@
+BẢN NGUỒN ĐÃ SỬA (KHÔNG PHẢI APK ĐÃ BUILD)
+====================================================
+NỘI DUNG GÓI ZIP:
+- FF_Floating_Swipe_A04s_V2/  (mã nguồn Android)
+- .github/workflows/build-ff-v2.yml  (workflow tạo APK)
+
+CÁCH BUILD:
+1. Giải nén gói.
+2. Tải lên repo GitHub của bạn cả thư mục FF_Floating_Swipe_A04s_V2.
+3. Đặt build-ff-v2.yml vào .github/workflows/ của repo.
+4. Vào Actions -> Build Floating Swipe A04s V2 APK -> Run workflow.
+5. Khi chạy thành công, tải artifact Floating-Swipe-A04s-V2-APK.zip;
+   giải nén, lấy app-debug.apk.
+
+BẢO MẬT VÀ GIỚI HẠN:
+- V2 vẫn cần quyền Trợ năng để mô phỏng vuốt, Android vẫn có thể hạn chế.
+- Không bảo đảm hoạt động trong Free Fire. KHÔNG tắt Play Protect để ép cài.
+- Ứng dụng không gửi dữ liệu ra Internet và không xin quyền đọc nội dung cửa sổ,
+  nhưng chưa được kiểm định bảo mật độc lập trên thiết bị thực tế.
+- Chưa thể biên dịch trực tiếp trong môi trường tạo bản sửa này.
